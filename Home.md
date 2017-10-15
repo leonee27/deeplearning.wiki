@@ -2,7 +2,7 @@ Welcome to the deeplearning wiki!
 
 书籍资源：
 * Regression
- * Machine Learning a Probabilistic Perspective, Chapter 7 pp 217 – 238
+ ** Machine Learning a Probabilistic Perspective, Chapter 7 pp 217 – 238
  * 机器学习实战, Chapter 8 pp 136 – 158
 o	Machine Learning a Algorithmic Perspective, pp 41 – 44
 o	Elements of Statistical Learning, pp 43 – 93
